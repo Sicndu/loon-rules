@@ -4,8 +4,8 @@ ya 的 Loon 自定义规则，由 Muse 维护。Loon 以远程规则订阅引用
 
 | 文件 | Loon 策略 | 内容 |
 |---|---|---|
-| rules/ai.list | AI代理 | AI 服务补充、Apple Intelligence |
-| rules/direct.list | DIRECT | Apple 推送/账号、Oracle 注册 |
+| rules/ai.list | AI代理 | 可莉 AI 未收录的 AI 服务、Apple Intelligence |
+| rules/direct.list | DIRECT | Apple ID、Oracle 注册 |
 | rules/proxy.list | 默认代理 | 少量需代理的站点 |
 | rules/reject.list | REJECT | 电信/联通开屏广告 |
 

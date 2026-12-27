@@ -1,8 +1,6 @@
 # AI 服务补充 → 策略 AI代理
-DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manus.ai
-DOMAIN-SUFFIX,you.com
 DOMAIN-SUFFIX,huggingface.co
 # Apple Intelligence / 私有云计算 / iCloud 专用代理
 DOMAIN,apple-relay.apple.com
