@@ -1,0 +1,9 @@
+# 开屏广告 / 广告接口拦截 → 策略 REJECT
+# 中国电信 App（2026-12-28）
+# 广告统计/下发
+DOMAIN,appgoadsz.189.cn
+DOMAIN,appgoadhd.189.cn
+# 开屏大图（需 w.189.cn 开 MITM；图标是 png 不受影响）
+URL-REGEX,^https?:\/\/w\.189\.cn\/bigdata\/.+\.jpe?g
+# 中国联通 App（2026-12-28）
+DOMAIN,smartad.10010.com

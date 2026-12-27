@@ -1,0 +1,11 @@
+# 自定义直连 → 策略 DIRECT
+# Apple 推送 / 账号：走直连更稳
+DOMAIN-SUFFIX,push.apple.com
+DOMAIN,idmsa.apple.com
+DOMAIN,account.apple.com
+DOMAIN,appleid.apple.com
+# Oracle Cloud 注册 / 控制台 / 验证码 / 支付验证（2026-12-27）
+DOMAIN-SUFFIX,oracle.com
+DOMAIN-SUFFIX,oraclecloud.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,cybersource.com
