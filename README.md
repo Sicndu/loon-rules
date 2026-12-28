@@ -11,6 +11,10 @@ ya 的 Loon 自定义规则，由 Muse 维护。Loon 以远程规则订阅引用
 
 配置文件本地 [Rule] 只保留个人域名相关两条和 FINAL。
 
+## 脚本
+- `scripts/jd_splash.js`：京东开屏补丁，删 `start` 里的 splash 条目和 `xview2Config` 里带预下载素材的弹层。配置文件里本地挂载（tag 京东开屏补丁），并配合本地规则 `AND,((DOMAIN,api.m.jd.com),(PROTOCOL,TCP)),REJECT` 逼京东走可解密的 HTTPS 接口。京东若异常，先删这条规则。
+- 注意：Loon 同一请求只跑一个 http-response 脚本，别在它前面加通配的诊断脚本。
+
 ## MITM 主机名（在配置文件 [Mitm] 里，不在规则里）
 - `w.189.cn`：电信开屏图拦截需要
 - **不要**给 `appgosz.189.cn` 开 MITM：它做了证书固定，开了电信 App 会连不上

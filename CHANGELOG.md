@@ -1,4 +1,5 @@
 # 变更记录
+- 2026-12-28 京东开屏：新增 scripts/jd_splash.js 补丁（删 start 的 splash 条目、xview2Config 带预下载素材的弹层），配合配置文件里拒绝 api.m.jd.com 非 HTTPS 长连接的本地规则；已冷启动验证开屏消失
 - 2026-12-28 去重：删 meta.ai（可莉 AI 已含）、push.apple.com（Apple Push 已含）、idmsa/account.apple.com（Apple Account 已含）；删 you.com（不用了）
 - 2026-12-28 建仓：把配置文件里零散的本地规则按策略拆成 4 个规则集
 - 2026-12-28 电信开屏：拦 appgoadsz/appgoadhd、w.189.cn/bigdata 大图；联通 smartad.10010.com
