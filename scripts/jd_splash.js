@@ -4,16 +4,17 @@
 // 只删条目，不拦接口，其余内容原样返回
 const url = $request.url;
 let body = $response.body;
+const isStart = /functionId=start/.test(url), isX = /functionId=xview2Config/.test(url);
 try {
   const obj = JSON.parse(body);
   let removed = 0;
   const isSplashItem = (e) => {
     if (!e || typeof e !== 'object' || Array.isArray(e)) return false;
-    const s = JSON.stringify(e);
-    if (/functionId=start/.test(url)) {
+    if (isStart) {
+      const s = JSON.stringify(e);
       return /launchSource=splash/.test(s) || ('ynSkip' in e && /ad_plan_id/.test(s));
     }
-    if (/functionId=xview2Config/.test(url)) {
+    if (isX) {
       if (!('layerId' in e)) return false;
       const list = e.preDownLoadList;
       return Array.isArray(list) && list.some((x) => x && /\.(mp4|jpe?g|png|webp)/i.test(x.url || ''));
