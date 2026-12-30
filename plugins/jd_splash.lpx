@@ -1,0 +1,11 @@
+#!name=京东开屏补丁
+#!desc=删除京东 start 接口里的开屏条目和 xview2Config 里带预下载素材的首页弹层。需配合本地规则 AND,((DOMAIN,api.m.jd.com),(PROTOCOL,TCP)),REJECT 逼京东走可解密的 HTTPS 接口。
+#!author=Sicndu
+#!homepage=https://github.com/Sicndu/loon-rules
+#!icon=https://raw.githubusercontent.com/Orz-3/mini/master/Color/jd.png
+
+[Script]
+http-response ^https:\/\/api\.m\.jd\.com\/client\.action\?functionId=(start|xview2Config) script-path=https://raw.githubusercontent.com/Sicndu/loon-rules/main/scripts/jd_splash.js, requires-body=true, timeout=10, tag=京东开屏补丁
+
+[MITM]
+hostname = api.m.jd.com
