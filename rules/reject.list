@@ -7,3 +7,6 @@ DOMAIN,appgoadhd.189.cn
 URL-REGEX,^https?:\/\/w\.189\.cn\/bigdata\/.+\.jpe?g
 # 中国联通 App（2026-12-28）
 DOMAIN,smartad.10010.com
+# 招行掌上生活 App（2026-12-30）
+# 开屏素材（.DAT 广告图，需 res.cc.cmbimg.cn 开 MITM；只拦 AdPlatformPublic 路径，卡面/活动图不受影响）
+URL-REGEX,^https?:\/\/res\.cc\.cmbimg\.(cn|com)\/fsp\/File\/AdPlatformPublic\/
