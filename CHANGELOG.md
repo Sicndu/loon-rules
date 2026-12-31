@@ -1,4 +1,5 @@
 # 变更记录
+- 2026-12-31 直连：加 controlplane.tailscale.com（Tailscale 控制连接）、push-apple.com.akadns.net（Apple 推送亚太接入点），两者原先落 FINAL 走代理且失败率高
 - 2026-12-30 掌上生活开屏：拦 res.cc.cmbimg.cn/fsp/File/AdPlatformPublic/ 广告素材（配置 MITM 加 res.cc.cmbimg.cn）
 - 2026-12-30 京东开屏补丁改成插件 plugins/jd_splash.lpx（本地脚本文件第二次丢失），脚本由 Loon 按插件资源下载；配置里不再放单独的脚本行，拦长连接的本地规则保留
 - 2026-12-29 京东开屏补丁：手机上本地脚本文件丢失导致补丁失效（开屏回来了），改为配置直接引用本仓库 scripts/jd_splash.js；脚本改轻量（xview2Config 不再逐项序列化）

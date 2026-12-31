@@ -11,3 +11,7 @@ DOMAIN-SUFFIX,oracle.com
 DOMAIN-SUFFIX,oraclecloud.com
 DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,cybersource.com
+# Tailscale 控制服务器（2026-12-31：落 FINAL 走代理，1181 次失败 603 次；手机 Loon 的 Tailscale 节点靠它保持在线）
+DOMAIN,controlplane.tailscale.com
+# Apple 推送亚太接入点（akadns 别名不在 Apple Push 规则集里，落 FINAL 走代理，91 次失败 42 次）
+DOMAIN-SUFFIX,push-apple.com.akadns.net
