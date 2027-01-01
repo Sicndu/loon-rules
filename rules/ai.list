@@ -2,6 +2,8 @@
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manus.ai
 DOMAIN-SUFFIX,huggingface.co
+# Muse（Meta AI）会话与图片上传
+DOMAIN-SUFFIX,metaaivm.com
 # Apple Intelligence / 私有云计算 / iCloud 专用代理
 DOMAIN,apple-relay.apple.com
 DOMAIN,apple-relay.fastly-edge.com
